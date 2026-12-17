@@ -233,13 +233,15 @@
       }
 
       .project {
-        display: grid;
-        grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-        align-items: center;
-        gap: 36px;
-        padding: 24px;
+        position: relative;
+        overflow: hidden;
         border: 1px solid var(--line);
         background: #fbfaf6;
+      }
+
+      .project:focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 4px;
       }
 
       .project-art {
@@ -269,9 +271,27 @@
         background: #edc8aa;
       }
 
+      .project-copy {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        padding: clamp(24px, 5vw, 56px);
+        color: #fff;
+        background: linear-gradient(180deg, rgba(0, 0, 0, 0.04) 10%, rgba(0, 0, 0, 0.78) 100%);
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 220ms ease;
+      }
+
       .project-type {
         margin-bottom: 6px;
         font-size: 0.73rem;
+      }
+
+      .project-copy .project-type {
+        color: rgba(255, 255, 255, 0.82);
       }
 
       .project h3 {
@@ -282,10 +302,22 @@
         letter-spacing: -0.04em;
       }
 
-      .project p:last-child {
+      .project-copy p:last-child {
         margin-bottom: 2px;
-        color: var(--muted);
+        color: #fff;
         font-size: 1rem;
+      }
+
+      .project:hover .project-copy,
+      .project:focus-visible .project-copy {
+        opacity: 1;
+      }
+
+      @media (hover: none) {
+        .project-copy {
+          background: linear-gradient(180deg, rgba(0, 0, 0, 0.04) 10%, rgba(0, 0, 0, 0.78) 100%);
+          opacity: 1;
+        }
       }
 
       .about-grid {
@@ -351,8 +383,6 @@
         }
 
         .project {
-          grid-template-columns: 1fr;
-          gap: 20px;
           min-height: 0;
         }
 
@@ -403,6 +433,10 @@
         html {
           scroll-behavior: auto;
         }
+
+        .project-copy {
+          transition: none;
+        }
       }
     </style>
   </head>
@@ -443,7 +477,7 @@
         </div>
 
         <div class="project-grid">
-          <article class="project">
+          <article class="project" tabindex="0">
             <figure class="project-art one">
               <img src="surrealcollage.jpg" alt="A surreal landscape collage with an ornate doorway, oversized flowers, and three figures" loading="lazy" decoding="async">
             </figure>
@@ -453,7 +487,7 @@
               <p>A surrealist landscape collage made with Adobe Photoshop.</p>
             </div>
           </article>
-          <article class="project">
+          <article class="project" tabindex="0">
             <figure class="project-art two">
               <img src="vectorlogo.jpg" alt="A black bow illustration with pink outline and the words “girlhood is a riot” on a pale background" loading="lazy" decoding="async">
             </figure>
@@ -463,7 +497,7 @@
               <p>A logo study pairing a bow illustration with the phrase “Girlhood is a riot.”</p>
             </div>
           </article>
-          <article class="project">
+          <article class="project" tabindex="0">
             <figure class="project-art three">
               <img src="For%20Portfolio/cakeontableblender.png" alt="A small cake on a reflective table in a dark 3D scene" loading="lazy" decoding="async">
             </figure>
@@ -473,7 +507,7 @@
               <p>A 3D scene featuring a small cake on a reflective table.</p>
             </div>
           </article>
-          <article class="project">
+          <article class="project" tabindex="0">
             <figure class="project-art two">
               <img src="For%20Portfolio/conditionalstatementandvariables.png" alt="A bright geometric illustration made of stacked pink shapes, orange circles, and green lines" loading="lazy" decoding="async">
             </figure>
@@ -483,7 +517,7 @@
               <p>A colorful geometric composition created for a programming assignment.</p>
             </div>
           </article>
-          <article class="project">
+          <article class="project" tabindex="0">
             <figure class="project-art three">
               <img src="For%20Portfolio/drawingforcode.jpeg" alt="A hand-drawn plan for a geometric design on green graph paper" loading="lazy" decoding="async">
             </figure>
@@ -493,7 +527,7 @@
               <p>A hand-drawn plan using color and shape as a starting point for code.</p>
             </div>
           </article>
-          <article class="project">
+          <article class="project" tabindex="0">
             <figure class="project-art one">
               <img src="For%20Portfolio/drawingturnedintocode.png" alt="A digital geometric composition of stacked pink shapes against a green background" loading="lazy" decoding="async">
             </figure>
