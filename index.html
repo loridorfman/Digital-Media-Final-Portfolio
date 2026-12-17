@@ -197,6 +197,11 @@
         scroll-margin-top: 24px;
       }
 
+      .work-section {
+        width: min(1320px, calc(100% - 32px));
+        margin-inline: auto;
+      }
+
       .section-heading {
         display: flex;
         align-items: baseline;
@@ -223,23 +228,24 @@
 
       .project-grid {
         display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 20px;
+        grid-template-columns: 1fr;
+        gap: 24px;
       }
 
       .project {
-        display: flex;
-        min-height: 300px;
-        flex-direction: column;
-        padding: 14px;
+        display: grid;
+        grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+        align-items: center;
+        gap: 36px;
+        padding: 24px;
         border: 1px solid var(--line);
         background: #fbfaf6;
       }
 
       .project-art {
         display: grid;
-        aspect-ratio: 6 / 5;
-        margin-bottom: 18px;
+        aspect-ratio: 4 / 3;
+        margin-bottom: 0;
         place-items: center;
         overflow: hidden;
       }
@@ -265,13 +271,13 @@
 
       .project-type {
         margin-bottom: 6px;
-        font-size: 0.66rem;
+        font-size: 0.73rem;
       }
 
       .project h3 {
         margin-bottom: 7px;
         font-family: var(--serif);
-        font-size: 1.55rem;
+        font-size: clamp(2rem, 3vw, 3rem);
         font-weight: 400;
         letter-spacing: -0.04em;
       }
@@ -279,7 +285,7 @@
       .project p:last-child {
         margin-bottom: 2px;
         color: var(--muted);
-        font-size: 0.88rem;
+        font-size: 1rem;
       }
 
       .about-grid {
@@ -344,12 +350,14 @@
           min-height: 300px;
         }
 
-        .project-grid {
+        .project {
           grid-template-columns: 1fr;
+          gap: 20px;
+          min-height: 0;
         }
 
-        .project {
-          min-height: 0;
+        .project-art {
+          aspect-ratio: 16 / 10;
         }
 
         .about-grid {
@@ -425,7 +433,7 @@
         </div>
       </section>
 
-      <section class="wrap section" id="work" aria-labelledby="work-title">
+      <section class="work-section section" id="work" aria-labelledby="work-title">
         <div class="section-heading">
           <div>
             <p class="section-label">Selected projects · 01—06</p>
@@ -439,49 +447,61 @@
             <figure class="project-art one">
               <img src="surrealcollage.jpg" alt="A surreal landscape collage with an ornate doorway, oversized flowers, and three figures" loading="lazy" decoding="async">
             </figure>
-            <p class="project-type">Digital collage</p>
-            <h3>Surreal Collage</h3>
-            <p>A surrealist landscape collage made with Adobe Photoshop.</p>
+            <div class="project-copy">
+              <p class="project-type">Digital collage</p>
+              <h3>Surreal Collage</h3>
+              <p>A surrealist landscape collage made with Adobe Photoshop.</p>
+            </div>
           </article>
           <article class="project">
             <figure class="project-art two">
               <img src="vectorlogo.jpg" alt="A black bow illustration with pink outline and the words “girlhood is a riot” on a pale background" loading="lazy" decoding="async">
             </figure>
-            <p class="project-type">Vector design</p>
-            <h3>Vector Logo</h3>
-            <p>A logo study pairing a bow illustration with the phrase “Girlhood is a riot.”</p>
+            <div class="project-copy">
+              <p class="project-type">Vector design</p>
+              <h3>Vector Logo</h3>
+              <p>A logo study pairing a bow illustration with the phrase “Girlhood is a riot.”</p>
+            </div>
           </article>
           <article class="project">
             <figure class="project-art three">
               <img src="For%20Portfolio/cakeontableblender.png" alt="A small cake on a reflective table in a dark 3D scene" loading="lazy" decoding="async">
             </figure>
-            <p class="project-type">3D modeling · Blender</p>
-            <h3>Cake on a Table</h3>
-            <p>A 3D scene featuring a small cake on a reflective table.</p>
+            <div class="project-copy">
+              <p class="project-type">3D modeling · Blender</p>
+              <h3>Cake on a Table</h3>
+              <p>A 3D scene featuring a small cake on a reflective table.</p>
+            </div>
           </article>
           <article class="project">
             <figure class="project-art two">
               <img src="For%20Portfolio/conditionalstatementandvariables.png" alt="A bright geometric illustration made of stacked pink shapes, orange circles, and green lines" loading="lazy" decoding="async">
             </figure>
-            <p class="project-type">Programming · Illustration</p>
-            <h3>Conditionals &amp; Variables</h3>
-            <p>A colorful geometric composition created for a programming assignment.</p>
+            <div class="project-copy">
+              <p class="project-type">Programming · Illustration</p>
+              <h3>Conditionals &amp; Variables</h3>
+              <p>A colorful geometric composition created for a programming assignment.</p>
+            </div>
           </article>
           <article class="project">
             <figure class="project-art three">
               <img src="For%20Portfolio/drawingforcode.jpeg" alt="A hand-drawn plan for a geometric design on green graph paper" loading="lazy" decoding="async">
             </figure>
-            <p class="project-type">Code · Initial sketch</p>
-            <h3>Drawing for Code</h3>
-            <p>A hand-drawn plan using color and shape as a starting point for code.</p>
+            <div class="project-copy">
+              <p class="project-type">Code · Initial sketch</p>
+              <h3>Drawing for Code</h3>
+              <p>A hand-drawn plan using color and shape as a starting point for code.</p>
+            </div>
           </article>
           <article class="project">
             <figure class="project-art one">
               <img src="For%20Portfolio/drawingturnedintocode.png" alt="A digital geometric composition of stacked pink shapes against a green background" loading="lazy" decoding="async">
             </figure>
-            <p class="project-type">Code · Digital version</p>
-            <h3>Drawing Turned Into Code</h3>
-            <p>A digital version of a geometric drawing, built from stacked shapes and bold colors.</p>
+            <div class="project-copy">
+              <p class="project-type">Code · Digital version</p>
+              <h3>Drawing Turned Into Code</h3>
+              <p>A digital version of a geometric drawing, built from stacked shapes and bold colors.</p>
+            </div>
           </article>
         </div>
       </section>
