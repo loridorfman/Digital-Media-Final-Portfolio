@@ -16,6 +16,7 @@
         --muted: #656960;
         --line: #d9d8cf;
         --accent: #e85d3f;
+        --collage-sky: #a7c6db;
         --sparkle-cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 19.6 12.4 30 16l-10.4 3.6L16 30l-3.6-10.4L2 16l10.4-3.6L16 2Z' fill='%23e85d3f' stroke='%2320231f' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E") 16 16;
         --handwritten: "Caveat", "Segoe Print", "Bradley Hand", "Noteworthy", "Chalkboard", "Comic Sans MS", cursive;
       }
@@ -89,12 +90,14 @@
 
       .hero {
         display: grid;
+        width: 100%;
         grid-template-columns: 1fr;
         align-items: center;
         justify-items: center;
         gap: 0;
         min-height: 570px;
         padding-block: 72px;
+        background: var(--collage-sky);
         text-align: center;
       }
 
