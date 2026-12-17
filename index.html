@@ -13,9 +13,6 @@
         --muted: #656960;
         --line: #d9d8cf;
         --accent: #e85d3f;
-        --green: #c6d89b;
-        --lavender: #d9cff1;
-        --blue: #c7dce5;
         --sparkle-cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 19.6 12.4 30 16l-10.4 3.6L16 30l-3.6-10.4L2 16l10.4-3.6L16 2Z' fill='%23e85d3f' stroke='%2320231f' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E") 16 16;
         --serif: Georgia, "Times New Roman", serif;
         --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -91,11 +88,17 @@
 
       .hero {
         display: grid;
-        grid-template-columns: 1.15fr 0.85fr;
+        grid-template-columns: 1fr;
         align-items: center;
-        gap: 64px;
+        justify-items: center;
+        gap: 0;
         min-height: 570px;
         padding-block: 72px;
+        text-align: center;
+      }
+
+      .hero > div {
+        max-width: 860px;
       }
 
       .eyebrow,
@@ -120,13 +123,14 @@
       }
 
       h1 {
-        max-width: 650px;
+        max-width: 860px;
+        margin-inline: auto;
         margin-bottom: 22px;
-        font-family: var(--serif);
+        font-family: var(--handwritten);
         font-size: clamp(3.5rem, 8vw, 6.7rem);
         font-weight: 400;
-        letter-spacing: -0.075em;
-        line-height: 0.94;
+        letter-spacing: -0.035em;
+        line-height: 1;
       }
 
       h1 em {
@@ -136,6 +140,7 @@
 
       .intro {
         max-width: 490px;
+        margin-inline: auto;
         margin-bottom: 28px;
         color: var(--muted);
         font-size: 1.05rem;
@@ -153,51 +158,6 @@
 
       .text-link:hover {
         color: var(--accent);
-      }
-
-      .artwork {
-        position: relative;
-        display: grid;
-        min-height: 370px;
-        place-items: center;
-        overflow: hidden;
-        background: var(--green);
-        transform: rotate(2deg);
-      }
-
-      .artwork::before,
-      .artwork::after {
-        position: absolute;
-        content: "";
-        border: 1px solid rgba(32, 35, 31, 0.35);
-        border-radius: 50%;
-      }
-
-      .artwork::before {
-        width: 280px;
-        height: 280px;
-      }
-
-      .artwork::after {
-        width: 205px;
-        height: 205px;
-      }
-
-      .artwork-shape {
-        width: 138px;
-        height: 220px;
-        border-radius: 50% 50% 5px 5px;
-        background: var(--accent);
-        transform: rotate(38deg);
-      }
-
-      .artwork-note {
-        position: absolute;
-        right: 18px;
-        bottom: 14px;
-        font-family: var(--serif);
-        font-size: 0.9rem;
-        font-style: italic;
       }
 
       .section {
@@ -376,10 +336,6 @@
           padding-block: 76px 60px;
         }
 
-        .artwork {
-          min-height: 300px;
-        }
-
         .project {
           min-height: 0;
         }
@@ -454,10 +410,6 @@
             Digital Media class.
           </p>
           <a class="text-link" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
-        </div>
-        <div class="artwork" role="img" aria-label="Abstract green, orange, and black geometric shapes">
-          <span class="artwork-shape" aria-hidden="true"></span>
-          <span class="artwork-note" aria-hidden="true">ideas in progress</span>
         </div>
       </section>
 
