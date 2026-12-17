@@ -252,6 +252,19 @@
         height: auto;
       }
 
+      .project-art video {
+        display: block;
+        width: 100%;
+        height: auto;
+        background: #20231f;
+      }
+
+      .video-project .project-copy {
+        position: static;
+        width: 100%;
+        padding: 8px clamp(12px, 2vw, 24px) 20px;
+      }
+
       .cake-project .project-art img {
         transform: scale(1.4);
       }
@@ -487,6 +500,19 @@
               </div>
             </article>
           </div>
+          <article class="project video-project">
+            <figure class="project-art">
+              <video controls preload="metadata" playsinline aria-label="Evolution of Computer Art video">
+                <source src="evolutionofcomputerart%281%29.mp4" type="video/mp4">
+                Your browser does not support MP4 video playback.
+              </video>
+            </figure>
+            <div class="project-copy">
+              <p class="project-type">Digital media · Video</p>
+              <h3>Evolution of Computer Art</h3>
+              <p>A video exploring the evolution of computer art.</p>
+            </div>
+          </article>
         </div>
       </section>
 

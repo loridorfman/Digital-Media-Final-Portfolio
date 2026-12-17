@@ -12,6 +12,7 @@ Open `index.html` and search for the starter text:
 - Change the About paragraph to say a little about you and what you learned.
 - Replace `your.email@example.com` with an email address you are comfortable sharing, or remove that contact link.
 - To show your own project images, replace each colored `.project-art` block with an `<img>` element and set its `src` to your image file.
+- To add a video project, keep the MP4 in the repository and add a `<video controls>` element with a `<source>` pointing to its file path.
 
 Keep a copy of your project images in this repository so they appear on the published site.
 
