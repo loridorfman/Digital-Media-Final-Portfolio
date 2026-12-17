@@ -62,7 +62,10 @@
         display: flex;
         align-items: center;
         justify-content: space-between;
+        width: 100%;
         min-height: 76px;
+        padding-inline: max(24px, calc((100% - 1120px) / 2));
+        background: var(--collage-sky);
         border-bottom: 1px solid var(--line);
       }
 
@@ -373,6 +376,7 @@
 
         .topbar {
           min-height: 68px;
+          padding-inline: 16px;
         }
 
         nav {
