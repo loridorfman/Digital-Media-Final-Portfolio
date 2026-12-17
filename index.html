@@ -238,10 +238,17 @@
 
       .project-art {
         display: grid;
-        min-height: 155px;
+        aspect-ratio: 4 / 3;
         margin-bottom: 18px;
         place-items: center;
         overflow: hidden;
+      }
+
+      .project-art img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
       }
 
       .project-art.one {
@@ -254,15 +261,6 @@
 
       .project-art.three {
         background: #edc8aa;
-      }
-
-      .project-art span {
-        color: rgba(32, 35, 31, 0.78);
-        font-family: var(--serif);
-        font-size: 3rem;
-        font-style: italic;
-        letter-spacing: -0.08em;
-        transform: rotate(-8deg);
       }
 
       .project-type {
@@ -354,10 +352,6 @@
           min-height: 0;
         }
 
-        .project-art {
-          min-height: 190px;
-        }
-
         .about-grid {
           grid-template-columns: 1fr;
           gap: 22px;
@@ -434,36 +428,60 @@
       <section class="wrap section" id="work" aria-labelledby="work-title">
         <div class="section-heading">
           <div>
-            <p class="section-label">Selected projects · 01—03</p>
+            <p class="section-label">Selected projects · 01—06</p>
             <h2 id="work-title">Things I made.</h2>
           </div>
-          <p>Replace these starter cards with projects from your class. Add an image, what you made, and one thing you learned.</p>
+          <p>A selection of class projects made with collage, illustration, 3D modeling, and code.</p>
         </div>
 
-        <div class="project-art one">
-          <img src="surrealcollage.jpg" alt="a surreal collage">
-            </div>
-            <p class="project-type">Surreal Collage · September, 2027</p>
-            <div class="project-art one">
-          <img src="surrealcollage.jpg" alt="a surreal collage">
-            </div>
-            <p>a surrealist collage made with adobe photoshop.</p>
+        <div class="project-grid">
+          <article class="project">
+            <figure class="project-art one">
+              <img src="surrealcollage.jpg" alt="A surreal landscape collage with an ornate doorway, oversized flowers, and three figures" loading="lazy" decoding="async">
+            </figure>
+            <p class="project-type">Digital collage</p>
+            <h3>Surreal Collage</h3>
+            <p>A surrealist landscape collage made with Adobe Photoshop.</p>
           </article>
           <article class="project">
-            <div class="project-art two" role="img" aria-label="Abstract blue project artwork">
-              <span aria-hidden="true">02</span>
-            </div>
-            <p class="project-type">Project type · Month, year</p>
-            <h3>Add your second project</h3>
-            <p>What were you trying to communicate? Share one choice or challenge you’re proud of.</p>
+            <figure class="project-art two">
+              <img src="vectorlogo.jpg" alt="A black bow illustration with pink outline and the words “girlhood is a riot” on a pale background" loading="lazy" decoding="async">
+            </figure>
+            <p class="project-type">Vector design</p>
+            <h3>Vector Logo</h3>
+            <p>A logo study pairing a bow illustration with the phrase “Girlhood is a riot.”</p>
           </article>
           <article class="project">
-            <div class="project-art three" role="img" aria-label="Abstract peach project artwork">
-              <span aria-hidden="true">03</span>
-            </div>
-            <p class="project-type">Project type · Month, year</p>
-            <h3>Add your third project</h3>
-            <p>What did you learn while making it? Replace this text with a detail from your process.</p>
+            <figure class="project-art three">
+              <img src="For%20Portfolio/cakeontableblender.png" alt="A small cake on a reflective table in a dark 3D scene" loading="lazy" decoding="async">
+            </figure>
+            <p class="project-type">3D modeling · Blender</p>
+            <h3>Cake on a Table</h3>
+            <p>A 3D scene featuring a small cake on a reflective table.</p>
+          </article>
+          <article class="project">
+            <figure class="project-art two">
+              <img src="For%20Portfolio/conditionalstatementandvariables.png" alt="A bright geometric illustration made of stacked pink shapes, orange circles, and green lines" loading="lazy" decoding="async">
+            </figure>
+            <p class="project-type">Programming · Illustration</p>
+            <h3>Conditionals &amp; Variables</h3>
+            <p>A colorful geometric composition created for a programming assignment.</p>
+          </article>
+          <article class="project">
+            <figure class="project-art three">
+              <img src="For%20Portfolio/drawingforcode.jpeg" alt="A hand-drawn plan for a geometric design on green graph paper" loading="lazy" decoding="async">
+            </figure>
+            <p class="project-type">Code · Initial sketch</p>
+            <h3>Drawing for Code</h3>
+            <p>A hand-drawn plan using color and shape as a starting point for code.</p>
+          </article>
+          <article class="project">
+            <figure class="project-art one">
+              <img src="For%20Portfolio/drawingturnedintocode.png" alt="A digital geometric composition of stacked pink shapes against a green background" loading="lazy" decoding="async">
+            </figure>
+            <p class="project-type">Code · Digital version</p>
+            <h3>Drawing Turned Into Code</h3>
+            <p>A digital version of a geometric drawing, built from stacked shapes and bold colors.</p>
           </article>
         </div>
       </section>
@@ -494,7 +512,7 @@
     </main>
 
     <footer class="wrap footer">
-      <span>© 2026 Your Name</span>
+      <span>© 2026 Lori Dorfman</span>
       <span>Made for Digital Media class</span>
     </footer>
   </body>
