@@ -208,9 +208,27 @@
         gap: 0;
       }
 
+      .project-pair {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+      }
+
       .project {
         position: relative;
         overflow: hidden;
+      }
+
+      .project-pair .project-copy {
+        padding: clamp(8px, 2vw, 24px);
+      }
+
+      .project-pair .project h3 {
+        font-size: clamp(1.25rem, 3vw, 3rem);
+      }
+
+      .project-pair .project-copy p:last-child {
+        font-size: clamp(0.8rem, 1.5vw, 1.25rem);
       }
 
       .project:focus-visible {
@@ -460,26 +478,28 @@
               <p>A colorful geometric composition created for a programming assignment.</p>
             </div>
           </article>
-          <article class="project" tabindex="0">
-            <figure class="project-art three">
-              <img src="For%20Portfolio/drawingforcode.jpeg" alt="A hand-drawn plan for a geometric design on green graph paper" loading="lazy" decoding="async">
-            </figure>
-            <div class="project-copy">
-              <p class="project-type">Code · Initial sketch</p>
-              <h3>Drawing for Code</h3>
-              <p>A hand-drawn plan using color and shape as a starting point for code.</p>
-            </div>
-          </article>
-          <article class="project" tabindex="0">
-            <figure class="project-art one">
-              <img src="For%20Portfolio/drawingturnedintocode.png" alt="A digital geometric composition of stacked pink shapes against a green background" loading="lazy" decoding="async">
-            </figure>
-            <div class="project-copy">
-              <p class="project-type">Code · Digital version</p>
-              <h3>Drawing Turned Into Code</h3>
-              <p>A digital version of a geometric drawing, built from stacked shapes and bold colors.</p>
-            </div>
-          </article>
+          <div class="project-pair">
+            <article class="project" tabindex="0">
+              <figure class="project-art three">
+                <img src="For%20Portfolio/drawingforcode.jpeg" alt="A hand-drawn plan for a geometric design on green graph paper" loading="lazy" decoding="async">
+              </figure>
+              <div class="project-copy">
+                <p class="project-type">Code · Initial sketch</p>
+                <h3>Drawing for Code</h3>
+                <p>A hand-drawn plan using color and shape as a starting point for code.</p>
+              </div>
+            </article>
+            <article class="project" tabindex="0">
+              <figure class="project-art one">
+                <img src="For%20Portfolio/drawingturnedintocode.png" alt="A digital geometric composition of stacked pink shapes against a green background" loading="lazy" decoding="async">
+              </figure>
+              <div class="project-copy">
+                <p class="project-type">Code · Digital version</p>
+                <h3>Drawing Turned Into Code</h3>
+                <p>A digital version of a geometric drawing, built from stacked shapes and bold colors.</p>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
 
