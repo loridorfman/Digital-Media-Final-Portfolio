@@ -206,8 +206,10 @@
       }
 
       .work-section {
-        width: min(1320px, calc(100% - 32px));
-        margin-inline: auto;
+        width: 100%;
+        margin: 0;
+        padding-block: 0;
+        border-top: 0;
       }
 
       .section-heading {
@@ -237,7 +239,7 @@
       .project-grid {
         display: grid;
         grid-template-columns: 1fr;
-        gap: 24px;
+        gap: 0;
       }
 
       .project {
@@ -454,15 +456,7 @@
         </div>
       </section>
 
-      <section class="work-section section" id="work" aria-labelledby="work-title">
-        <div class="section-heading">
-          <div>
-            <p class="section-label">Selected projects · 01—06</p>
-            <h2 id="work-title">Things I made.</h2>
-          </div>
-          <p>A selection of class projects made with collage, illustration, 3D modeling, and code.</p>
-        </div>
-
+      <section class="work-section section" id="work" aria-label="Project gallery">
         <div class="project-grid">
           <article class="project" tabindex="0">
             <figure class="project-art one">
