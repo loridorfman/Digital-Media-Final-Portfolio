@@ -352,6 +352,31 @@
         font-size: 0.78rem;
       }
 
+      .back-to-top {
+        position: fixed;
+        right: 20px;
+        bottom: 20px;
+        z-index: 20;
+        width: 44px;
+        height: 44px;
+        border: 1px solid rgba(32, 35, 31, 0.18);
+        border-radius: 50%;
+        background: var(--collage-sky);
+        color: var(--ink);
+        font-family: var(--handwritten);
+        font-size: 1.25rem;
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(10px);
+        transition: opacity 180ms ease, transform 180ms ease, visibility 180ms;
+      }
+
+      .back-to-top.is-visible {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
+
       @media (max-width: 760px) {
         .hero {
           grid-template-columns: 1fr;
@@ -540,5 +565,30 @@
       <span>© 2026 Lori Dorfman</span>
       <span>Made for Digital Media class</span>
     </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
+
+    <script>
+      const backToTop = document.querySelector(".back-to-top");
+      const videos = document.querySelectorAll("video");
+
+      window.addEventListener("scroll", () => {
+        backToTop.classList.toggle("is-visible", window.scrollY > 500);
+      });
+
+      backToTop.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      videos.forEach((video) => {
+        video.addEventListener("play", () => {
+          videos.forEach((otherVideo) => {
+            if (otherVideo !== video) {
+              otherVideo.pause();
+            }
+          });
+        });
+      });
+    </script>
   </body>
 </html>
